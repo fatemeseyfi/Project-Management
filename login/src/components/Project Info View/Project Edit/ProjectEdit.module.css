@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.main_container{
+  @apply flex flex-col w-[1168px] mt-[32px] mr-[32px] px-[32px] pb-[50px] pt-[32px] border-[1px] rounded-[16px] border-[#B2B9C0];
+}
+
+.div_project_name{
+  @apply flex items-center;
+}
+
+.icon_edit{
+  @apply h-[40px] w-[40px] ml-[16px];
+}
+
+.para_edit_prj{
+  @apply text-[24px] font-semibold text-[#495057] ml-4 whitespace-nowrap;
+}
+
+.div_prj_info{
+  @apply flex flex-col gap-[20px] mt-[40px] text-[16px];
+}
+
+.span_icon{
+  @apply absolute inset-y-0 right-[16px] flex items-center;
+}
+
+.icon_calendar{
+  @apply h-[24px] w-[24px];
+}
+
+.information_container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 100px;
+}
+
+.information_container_exp {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  justify-content: flex-start;
+  gap: 100px;
+}
+
+#project_info_container label{
+  font-size: 16px;
+  font-weight: bold;
+  color: #495057;
+  width: 100px;
+  white-space: nowrap;
+}
+
+#project_info_container input, #project_info_container select{
+  width: 475px;
+  height: 40px;
+  border:2px solid #BBC1C7;
+  background-color: #F8F9FA;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #000B58;
+  white-space: nowrap;
+  padding: 2px 8px;
+}
+
+.date_input{
+  text-align: left;
+  font-family: Arial;
+}
+
+#project_info_container ::placeholder{
+  text-align: left;
+  font-family: Arial;
+  font-size: 16px;
+  color: #495057;
+}
+
+#project_info_container textarea{
+  width: 475px;
+  height: 160px;
+  padding: 8.5px 15px;
+  font-size: 16px;
+  color: #000B58;
+  font-weight: 300;
+  border:2px solid #BBC1C7;
+  background-color:#F8F9FA ;
+  border-radius: 5px;
+  resize: none;
+  overflow-y: auto;
+  text-align: right;
+  white-space: normal;
+}
+
+.button_container{
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-end;
+  margin-top: 32px;
+}
+
+.btn_apply_change{
+  width: 120px;
+  height: 40px;
+  border: none;
+  border-radius: 5px;
+  background-color: #000B58;
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn_apply_change:hover {
+  background-color: #003366; 
+  transform: scale(1.05); 
+}
+
+.btn_cancel_change{
+  width: 120px;
+  height: 40px;
+  border: 2px solid #000B58;
+  background-color: #FFFFFF;
+  border-radius: 5px;
+  color: #000B58;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.btn_cancel_change:hover {
+  background-color: #003366; 
+  color: #FFFFFF; 
+  transform: scale(1.05); 
+}

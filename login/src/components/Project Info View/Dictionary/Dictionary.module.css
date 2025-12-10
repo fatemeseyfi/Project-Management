@@ -1,0 +1,244 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.container{
+  @apply flex flex-col w-[1168px] mt-[32px] mr-[32px] px-[32px] pb-[16px] pt-[32px] border-[#B2B9C0] border-[1px] rounded-[16px];
+}
+
+.title_div{
+  @apply flex items-center;
+}
+
+.maximise_icon{
+  @apply h-[40px] w-[40px] ml-[16px];
+}
+
+.title{
+  @apply text-[24px] text-[#495057] whitespace-nowrap;
+}
+
+.search_bar{
+  @apply relative;
+}
+
+.search_field{
+  @apply w-[320px] h-[40px] border-[#B2B9C0] border-[2px] pr-[56px] rounded-[8px] bg-[#F8F9FA] placeholder-[#495057];
+}
+
+.search_span{
+  @apply absolute inset-y-0 right-[16px] flex items-center;
+}
+
+.search_icon{
+  @apply h-[18px] w-[18px];
+}
+
+.add_btn{
+  @apply w-[120px] h-[32px] mr-[16px] bg-[#000B58] rounded-[5px] text-[#F8F9FA] text-[16px];
+}
+
+.search_btn_table{
+  @apply w-[1104px] mt-[32px] pb-[16px] px-[16px] border-[1px] border-[#E2E5E9] rounded-[16px];
+}
+
+.search_btn{
+  @apply flex flex-row h-[72px] py-[16px] items-center justify-between;
+}
+
+.table{
+  @apply w-[1072px] border-collapse mb-[20px];
+}
+
+.col1{
+  @apply w-[104px];
+}
+
+.col2{
+  @apply w-[199px];
+}
+
+.col3{
+  @apply w-[481px];
+}
+
+.col4{
+  @apply w-[81px];
+}
+.checkbox_container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.hidden_checkbox {
+  display: none; /* Hide the default checkbox */
+}
+
+.checkmark {
+  width: 20px; 
+  height: 20px; 
+  margin-left: 20px;
+  border: 2px solid #000B58; 
+  border-radius: 4px; 
+  position: relative;
+  flex-shrink: 0;
+}
+
+.hidden_checkbox:checked + .checkmark {
+  background-color: #000B58; 
+}
+
+.hidden_checkbox:checked + .checkmark::after {
+  content: '';
+  position: absolute;
+  left: 5px; 
+  top: 0px; 
+  width: 6px; 
+  height: 12px; 
+  border: solid white;
+  border-width: 0 2px 2px 0; 
+  transform: rotate(45deg); 
+}
+
+.menu_container{
+  position: relative;
+  display: inline-block;
+}
+
+.three_dotsDictionary,.three_dotsRowDictionary{
+  background: none;   
+  color: #0D062D;
+  font-size: 16px;
+}
+
+.dropdown_menuTableDictionary{
+  width: 208px;
+  display: none; 
+  position: absolute; 
+  top: 27px; 
+  left: 16px; 
+  background: #FFFFFF; 
+  border: 2px solid #E2E5E9;
+  border-radius: 8px;
+  z-index: 1000;
+}
+
+.dropdown_RowDictionary{
+  width: 192px;
+  display: none;
+  position: absolute; 
+  top: 27px; 
+  left: 0; 
+  background: #FFFFFF; 
+  border: 2px solid #E2E5E9; 
+  border-radius: 8px;
+  z-index: 1000; 
+}
+
+.dropdown_RowDictionary ul, .dropdown_menuTableDictionary ul{
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dropdown_RowDictionary li, .dropdown_menuTableDictionary li{
+  padding: 12px 12px 12px 0px;
+  font-weight: normal;
+  font-size: 14px;
+  cursor: pointer;
+  color: #495057;
+  text-align: start;
+}
+
+.dropdown_menuTableDictionary li:last-child{
+  color: #D92D20;
+}
+
+.dropdown_menuTableDictionary li:hover, .dropdown_RowDictionary li:hover{
+  background-color: #f0f0f0;
+}
+
+.header_row_container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#dictionary_table .t_header_container{
+  display: flex;
+  align-items: center;
+  justify-items: flex-start;
+  padding-right: 16px;
+}
+
+th,td {
+  border-bottom: none;
+  vertical-align: middle; 
+}
+
+th img{
+  margin-left: 16px;
+} 
+
+th:not(:last-child),
+td:not(:last-child) {
+  border-left: 2px solid #D9D9D9;
+}
+
+td:last-child {
+  text-align: center;
+}
+
+th{
+  font-size: 16px;
+  font-weight: bold;
+  color:#495057 ;
+  padding: 16px 0px;
+}
+
+tr {
+  border-bottom: none;
+}
+
+tr span {
+  font-size: 16px;
+  color: #495057; 
+}
+
+tr:hover td{
+  background-color: #f3f4f6;
+  border-radius: 8px;
+}
+
+#dictionary_table td:not(:last-child):not(:first-child):not(:nth-child(4)){
+  text-align: right;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+  padding: 20px 16px 20px 8px;
+}
+
+#dictionary_table  .td_explanation {
+  font-size: 16px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  display: box; 
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  line-height: 20px;
+  max-height: 20px;
+  padding: 0 8px 0px 16px;
+  text-align: right;
+}
+
+#dictionary_table td:nth-child(3), .checkbox_container label, .dropdown_menuTableDictionary li span {
+  font-family: Arial;
+}

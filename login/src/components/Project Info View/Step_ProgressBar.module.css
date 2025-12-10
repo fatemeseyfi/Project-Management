@@ -1,0 +1,249 @@
+*{
+    box-sizing: border-box;
+}
+
+.timeline{
+    font-size: 14px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: absolute;
+    top: 80px;
+    padding-bottom: 166px;
+}
+
+.timeline, .timeline *, .timeline *::after, .timeline *::before{
+    box-sizing: border-box;
+}
+
+.timeline_item:not(:last-child)::after {
+    content: '';
+    width: 2px;
+    background-color: #000B58;
+    position: absolute;
+    right: 14px; 
+    top: 20px; 
+    bottom: -20px; 
+}
+
+.timeline_item{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    width:100%;
+    position: relative;
+}
+
+.timeline_icon{
+    width: 24px;
+    height: 24px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-right: 3px;
+}
+
+.timeline_container{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    margin-right: 60px;
+    gap: 22px;
+}
+
+.timeline_date{
+    color: #000B58;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+    width: 120px;
+}
+
+.timeline_read_content, .timeline_unread_content{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 481px;
+    border-radius: 8px;
+    padding: 16px 13px;
+}
+
+.timeline_read_content{
+    background-color: #F8F9FA;
+    border: 2px solid #E2E6E9;
+    gap: 15px;
+}
+
+.timeline_unread_content{
+    background-color: #E2E6E9;
+    gap: 10px;
+}
+
+.modal_profile{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.modal_unread_status{
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.timeline_content_exp{
+    font-size: 14px;
+    white-space: normal;
+    word-spacing: 1px;
+}
+
+@media (max-width: 700px) { 
+    .timeline_icon{
+        width: 18px;
+        height: 18px;
+        margin-right: 6px;
+    }
+    .timeline_read_content, .timeline_unread_content{
+        width: 210px;
+    }
+
+    .modal_profile{
+        width: 32px;
+        height: 32px;
+    }
+
+    .modal_unread_status{
+        width: 6px;
+        height: 6px;
+    }
+
+    .timeline_content_exp{
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 700px) and (max-width: 750px) {
+    .timeline_icon{
+        width: 18px;
+        height: 18px;
+        margin-right: 6px;
+    }
+    .timeline_read_content, .timeline_unread_content{
+        width: 270px;
+    }
+
+    .modal_profile{
+        width: 32px;
+        height: 32px;
+    }
+    .modal_unread_status{
+        width: 6px;
+        height: 6px;
+    }
+
+    .timeline_content_exp{
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 750px) and (max-width: 800px) {
+    .timeline_icon{
+        width: 18px;
+        height: 18px;
+        margin-right: 6px;
+    }
+    .timeline_read_content, .timeline_unread_content{
+        width: 320px;
+    }
+
+    .modal_profile{
+        width: 32px;
+        height: 32px;
+    }
+    .modal_unread_status{
+        width: 6px;
+        height: 6px;
+    }
+
+    .timeline_content_exp{
+        font-size: 12px;
+    }
+}
+
+@media (min-width: 800px) and (max-width: 850px) {
+    .timeline_icon{
+        width: 18px;
+        height: 18px;
+        margin-right: 6px;
+    }
+   
+    .timeline_read_content, .timeline_unread_content{
+        width: 360px;
+    }
+
+    .modal_profile{
+        width: 32px;
+        height: 32px;
+    }
+    .modal_unread_status{
+        width: 6px;
+        height: 6px;
+    }
+}
+
+@media (min-width: 850px) and (max-width: 900px) {
+    .timeline_icon{
+        width: 18px;
+        height: 18px;
+        margin-right: 6px;
+    }
+    .timeline_read_content, .timeline_unread_content{
+        width: 390px;
+    }
+
+    .modal_profile{
+        width: 32px;
+        height: 32px;
+    }
+    .modal_unread_status{
+        width: 6px;
+        height: 6px;
+    }
+}
+
+@media (min-width: 900px) and (max-width: 950px) {
+    .timeline_icon{
+        width: 18px;
+        height: 18px;
+        margin-right: 6px;
+    }
+    .timeline_read_content, .timeline_unread_content{
+        width: 420px;
+    }
+
+    .modal_profile{
+        width: 32px;
+        height: 32px;
+    }
+    .modal_unread_status{
+        width: 6px;
+        height: 6px;
+    }
+}
+
+@media (min-width: 950px) and (max-width: 1000px) {
+    
+    .timeline_read_content, .timeline_unread_content{
+        width: 440px;
+    }
+
+}
+
+@media (min-width: 1000px){
+   
+    .timeline_read_content, .timeline_unread_content{
+    width: 481px;
+    }
+}
+

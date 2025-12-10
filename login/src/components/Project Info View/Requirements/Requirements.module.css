@@ -1,0 +1,246 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.main_container{
+  @apply flex flex-col w-[1168px] mt-[32px] mr-[32px] px-[32px] pb-[16px] pt-[32px] border-[#B2B9C0] border-[1px] rounded-[16px];
+}
+
+.div_req{
+  @apply flex items-center;
+}
+
+.maximise{
+  @apply h-[40px] w-[40px] ml-[16px];
+}
+
+.req{
+  @apply text-[24px] text-[#495057] whitespace-nowrap;
+}
+
+.main_content{
+  @apply w-[1104px] mt-[32px] pb-[16px] px-[16px] border-[1px] border-[#E2E5E9] rounded-[16px];
+}
+
+.div_btn_search{
+  @apply flex flex-row h-[72px] py-[16px] items-center justify-between;
+}
+
+.div_relative{
+  @apply relative;
+}
+
+.search{
+  @apply w-[320px] h-[40px] border-[#B2B9C0] border-[2px] pr-[56px] rounded-[8px] bg-[#F8F9FA] placeholder-[#495057];
+}
+
+.span_search{
+  @apply absolute inset-y-0 right-[16px] flex items-center;
+}
+
+.icon_search{
+  @apply h-[18px] w-[18px];
+}
+
+.btn_new{
+  @apply w-[120px] h-[32px] mr-[16px] bg-[#000B58] rounded-[5px] text-[#F8F9FA] text-[16px];
+}
+
+.checkbox_container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.checkbox_container label{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hidden_checkbox {
+  display: none; /* Hide the default checkbox */
+}
+
+.table{
+  @apply w-[1072px] border-collapse mb-[20px];
+}
+
+.col1{
+  @apply w-[104px];
+}
+
+.col2{
+  @apply w-[175px];
+}
+
+.col3{
+  @apply w-[81px];
+}
+
+.checkmark {
+  width: 20px; 
+  height: 20px; 
+  margin-left: 20px;
+  border: 2px solid #000B58; 
+  border-radius: 4px; 
+  position: relative;
+}
+
+.hidden_checkbox:checked + .checkmark {
+  background-color: #000B58; 
+}
+
+.hidden_checkbox:checked + .checkmark::after {
+  content: '';
+  position: absolute;
+  left: 5px; 
+  top: 0px; 
+  width: 6px; 
+  height: 12px; 
+  border: solid white;
+  border-width: 0 2px 2px 0; 
+  transform: rotate(45deg); 
+}
+
+.menu_container{
+  position: relative;
+  display: inline-block;
+}
+
+.three_dotsRequirement,.three_dotsRowRequirement{
+  background: none;   
+  color: #0D062D;
+  font-size: 16px;
+}
+
+.dropdown_menuTableRequirement{
+  width: 208px;
+  display: none; 
+  position: absolute; 
+  top: 27px; 
+  left: 16px; 
+  background: #FFFFFF; 
+  border: 2px solid #E2E5E9;
+  border-radius: 8px;
+  z-index: 1000;
+}
+
+.dropdown_RowRequirement{
+  width: 192px;
+  display: none;
+  position: absolute; 
+  top: 27px; 
+  left: 0; 
+  background: #FFFFFF; 
+  border: 2px solid #E2E5E9; 
+  border-radius: 8px;
+  z-index: 1000; 
+}
+
+.dropdown_RowRequirement ul, .dropdown_menuTableRequirement ul{
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dropdown_RowRequirement li, .dropdown_menuTableRequirement li{
+  padding: 12px 12px 12px 0px;
+  font-weight: normal;
+  font-size: 14px;
+  cursor: pointer;
+  color: #495057;
+  text-align: start;
+}
+
+.dropdown_menuTableRequirement li:last-child{
+  color: #D92D20;
+}
+
+.dropdown_menuTableRequirement li:hover, .dropdown_RowRequirement li:hover{
+  background-color: #f0f0f0;
+}
+
+.dropdown_menuTableRequirement li span{
+  font-family: Arial;
+}
+
+.header_row_container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#requirement_table .t_header_container{
+  display: flex;
+  align-items: center;
+  justify-items: flex-start;
+  padding-right: 16px;
+}
+
+th,td {
+  border-bottom: none;
+  vertical-align: middle; 
+}
+
+th img{
+  margin-left: 16px;
+} 
+
+th:not(:last-child),
+td:not(:last-child) {
+  border-left: 2px solid #D9D9D9;
+}
+
+td:last-child {
+  text-align: center;
+}
+
+th{
+  font-size: 16px;
+  font-weight: bold;
+  color:#495057 ;
+  padding: 16px 0px;
+}
+
+tr {
+  border-bottom: none;
+}
+
+tr span {
+  font-size: 16px;
+  font-weight: normal;
+  color: #495057;
+}
+
+tr:hover td{
+  background-color: #f3f4f6;
+  border-radius: 8px;
+}
+
+
+#requirement_table  .td_explanation {
+  font-size: 16px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  display: box; 
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  line-height: 20px;
+  max-height: 20px;
+  padding: 0 8px;
+  text-align: right;
+}
+
+#requirement_table td:not(:last-child):not(:first-child):not(:nth-child(6)){
+  text-align: right;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+  padding: 20px 16px 20px 8px;
+}
